@@ -1,0 +1,47 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "venice-web": {
+      "name": "Venice Web",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8787/v1",
+        "apiKey": "local"
+      },
+      "models": {
+        "main": {
+          "name": "Venice Web — main",
+          "capabilities": {
+            "tools": true,
+            "input": ["text"],
+            "output": ["text"],
+            "reasoning": {
+              "supported": true,
+              "fields": ["reasoning_content"]
+            }
+          },
+          "limit": {
+            "context": 32000,
+            "output": 8000
+          }
+        },
+        "alt": {
+          "name": "Venice Web — alt",
+          "capabilities": {
+            "tools": true,
+            "input": ["text"],
+            "output": ["text"],
+            "reasoning": {
+              "supported": true,
+              "fields": ["reasoning_content"]
+            }
+          },
+          "limit": {
+            "context": 32000,
+            "output": 8000
+          }
+        }
+      }
+    }
+  }
+}

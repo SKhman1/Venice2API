@@ -1,0 +1,8 @@
+{
+  "port": 8787,
+  "token": "local",
+  "accounts": [
+    { "id": "main", "label": "Venice Main", "profile": "./profiles/main", "headless": false },
+    { "id": "alt", "label": "Venice Alt", "profile": "./profiles/alt", "headless": false }
+  ]
+}

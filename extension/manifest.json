@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Harnessport Bridge",
+  "version": "0.2.1",
+  "description": "Lets the local Harnessport bridge (127.0.0.1) drive web AI chats in this Chrome profile for OpenCode.",
+  "permissions": ["debugger", "tabs", "storage", "alarms"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Harnessport Bridge", "default_popup": "popup.html" }
+}

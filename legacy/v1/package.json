@@ -1,0 +1,15 @@
+{
+  "name": "venice-web-bridge",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "OpenAI-compatible bridge that drives Venice web chat in Chrome profiles, one per account.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "login": "node src/login.mjs",
+    "status": "node src/status.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "harnessport",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "OpenAI-compatible bridge that lets OpenCode use signed-in web AI chats (Venice, optionally ChatGPT, Gemini, Grok) through your own Chrome.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "status": "node src/cli.mjs status",
+    "discover": "node src/cli.mjs discover",
+    "login": "node src/login.mjs",
+    "test": "node --test test/*.test.mjs",
+    "signin": "node src/open-signins.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "port": 8787,
+  "token": "local",
+  "maxPromptChars": 400000,
+  "toolDescriptionLimit": 1500,
+  "localShortcuts": {
+    "title": true,
+    "summary": true
+  },
+  "accounts": [
+    {
+      "id": "aetheracc",
+      "provider": "venice",
+      "label": "Venice aetheracc",
+      "browser": "extension"
+    },
+    {
+      "id": "baconacc",
+      "provider": "venice",
+      "label": "Venice baconacc",
+      "browser": "extension"
+    },
+    {
+      "id": "fazaacc",
+      "provider": "venice",
+      "label": "Venice fazaacc",
+      "browser": "extension"
+    },
+    {
+      "id": "mandaacc",
+      "provider": "venice",
+      "label": "Venice mandaacc",
+      "browser": "extension"
+    },
+    {
+      "id": "progmeracc",
+      "provider": "venice",
+      "label": "Venice progmeracc",
+      "browser": "extension"
+    },
+    {
+      "id": "tessaacc",
+      "provider": "venice",
+      "label": "Venice tessaacc",
+      "browser": "extension"
+    }
+  ],
+  "models": [
+    {
+      "id": "venice-agent",
+      "accounts": [
+        "aetheracc",
+        "baconacc",
+        "fazaacc",
+        "mandaacc",
+        "progmeracc",
+        "tessaacc"
+      ],
+      "mode": "classic"
+    },
+    {
+      "id": "venice-aetheracc",
+      "account": "aetheracc",
+      "mode": "classic"
+    },
+    {
+      "id": "venice-baconacc",
+      "account": "baconacc",
+      "mode": "classic"
+    },
+    {
+      "id": "venice-fazaacc",
+      "account": "fazaacc",
+      "mode": "classic"
+    },
+    {
+      "id": "venice-mandaacc",
+      "account": "mandaacc",
+      "mode": "classic"
+    },
+    {
+      "id": "venice-progmeracc",
+      "account": "progmeracc",
+      "mode": "classic"
+    },
+    {
+      "id": "venice-tessaacc",
+      "account": "tessaacc",
+      "mode": "classic"
+    }
+  ]
+}

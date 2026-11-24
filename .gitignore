@@ -1,0 +1,5 @@
+profiles/
+node_modules/
+logs/
+*.log
+accounts.local.json
